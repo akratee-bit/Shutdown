@@ -1,0 +1,3 @@
+def shutdown():
+    print("This function is used for shutdown the game")
+    shutdown()
